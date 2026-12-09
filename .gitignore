@@ -1,0 +1,32 @@
+# Unity caches, local settings, and build output
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE files and generated project files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.unityproj
+*.svd
+*.opendb
+*.VC.db
+UpgradeLog*.htm
+sysinfo.txt
+
+# OS metadata
+.DS_Store
+Thumbs.db
